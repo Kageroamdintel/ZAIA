@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zaia Grupo – Manutenção de Informática & Peças 3D</title>
+  <meta name="description" content="Zaia Grupo: especialistas em manutenção de informática, impressão e venda de peças 3D personalizadas. Entre em contato pelo WhatsApp." />
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" />
+  <!-- AOS Animation -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" />
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-icon"><i class="fas fa-cube"></i></span>
+        <span class="logo-text">ZAIA <span class="logo-accent">GRUPO</span></span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Início</a></li>
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#pecas3d">Peças 3D</a></li>
+        <li><a href="#videos">Portfólio</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+      <a href="https://wa.me/5511965453806" target="_blank" class="btn-whatsapp-nav">
+        <i class="fab fa-whatsapp"></i> WhatsApp
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home">
+    <div class="hero-bg"></div>
+    <div class="hero-particles" id="particles"></div>
+    <div class="hero-content" data-aos="fade-up">
+      <div class="hero-badge"><i class="fas fa-bolt"></i> Tecnologia & Inovação</div>
+      <h1 class="hero-title">
+        ZAIA <span class="text-accent">GRUPO</span>
+      </h1>
+      <p class="hero-subtitle">
+        Manutenção Profissional de Informática<br />
+        <span class="text-accent">+ Impressão & Venda de Peças 3D</span>
+      </p>
+      <p class="hero-desc">
+        Soluções tecnológicas completas para sua empresa e residência. Conserto de computadores, notebooks, periféricos e peças personalizadas em impressão 3D de alta precisão.
+      </p>
+      <div class="hero-buttons">
+        <a href="https://wa.me/5511965453806?text=Olá!%20Vim%20pelo%20site%20e%20gostaria%20de%20um%20orçamento." target="_blank" class="btn btn-primary">
+          <i class="fab fa-whatsapp"></i> Solicitar Orçamento
+        </a>
+        <a href="#servicos" class="btn btn-outline">
+          <i class="fas fa-tools"></i> Ver Serviços
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-num">500+</span>
+          <span class="stat-label">Clientes Atendidos</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">1000+</span>
+          <span class="stat-label">Peças Impressas</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">10+</span>
+          <span class="stat-label">Anos de Experiência</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <a href="#servicos"><i class="fas fa-chevron-down"></i></a>
+    </div>
+  </section>
+
+  <!-- ===== SERVIÇOS ===== -->
+  <section class="section" id="servicos">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">O que fazemos</span>
+        <h2 class="section-title">Nossos <span class="text-accent">Serviços</span></h2>
+        <p class="section-desc">Atendimento especializado com diagnóstico preciso e soluções rápidas para todos os seus equipamentos.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="service-icon"><i class="fas fa-laptop-medical"></i></div>
+          <h3>Manutenção de Notebooks</h3>
+          <p>Troca de tela, teclado, bateria, HD/SSD, limpeza interna, atualização de hardware e reinstalação de sistema.</p>
+          <a href="https://wa.me/5511965453806?text=Preciso%20de%20manutenção%20no%20meu%20notebook." target="_blank" class="service-link">Solicitar <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="service-icon"><i class="fas fa-desktop"></i></div>
+          <h3>Manutenção de Desktops</h3>
+          <p>Diagnóstico completo, limpeza, troca de componentes, upgrade de memória RAM, placas de vídeo e processadores.</p>
+          <a href="https://wa.me/5511965453806?text=Preciso%20de%20manutenção%20no%20meu%20desktop." target="_blank" class="service-link">Solicitar <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="service-icon"><i class="fas fa-print"></i></div>
+          <h3>Impressão 3D Personalizada</h3>
+          <p>Criação e impressão de peças sob medida em PLA, ABS e PETG. Protótipos, reposições e produtos personalizados.</p>
+          <a href="https://wa.me/5511965453806?text=Gostaria%20de%20fazer%20uma%20peça%20em%20impressão%203D." target="_blank" class="service-link">Solicitar <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="service-card" data-aos="fade-up" data-aos-delay="400">
+          <div class="service-icon"><i class="fas fa-network-wired"></i></div>
+          <h3>Redes & Infraestrutura</h3>
+          <p>Instalação e configuração de redes Wi-Fi, cabeamento estruturado, roteadores e switches para empresas e residências.</p>
+          <a href="https://wa.me/5511965453806?text=Preciso%20de%20serviço%20de%20rede." target="_blank" class="service-link">Solicitar <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="service-card" data-aos="fade-up" data-aos-delay="500">
+          <div class="service-icon"><i class="fas fa-shield-virus"></i></div>
+          <h3>Remoção de Vírus</h3>
+          <p>Limpeza completa de malware, vírus e spyware. Formatação, backup de dados e proteção avançada do sistema.</p>
+          <a href="https://wa.me/5511965453806?text=Meu%20computador%20está%20com%20vírus." target="_blank" class="service-link">Solicitar <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="service-card" data-aos="fade-up" data-aos-delay="600">
+          <div class="service-icon"><i class="fas fa-hdd"></i></div>
+          <h3>Recuperação de Dados</h3>
+          <p>Recuperação de arquivos de HDs, SSDs e pendrives danificados. Backup profissional em nuvem e dispositivos locais.</p>
+          <a href="https://wa.me/5511965453806?text=Perdi%20meus%20dados%20e%20preciso%20de%20recuperação." target="_blank" class="service-link">Solicitar <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PEÇAS 3D ===== -->
+  <section class="section section-dark" id="pecas3d">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">Loja Virtual</span>
+        <h2 class="section-title">Peças <span class="text-accent">3D</span> em Destaque</h2>
+        <p class="section-desc">Peças únicas e personalizadas impressas com tecnologia de ponta. Resistentes, precisas e sob encomenda.</p>
+      </div>
+      <div class="products-grid">
+        <div class="product-card" data-aos="zoom-in" data-aos-delay="100">
+          <div class="product-badge">Popular</div>
+          <div class="product-icon"><i class="fas fa-fan"></i></div>
+          <h3>Suporte para Fan Cooler</h3>
+          <p>Suporte personalizado para coolers de CPU/GPU. Impressão em PLA de alta resistência.</p>
+          <div class="product-footer">
+            <span class="product-price">Sob consulta</span>
+            <a href="https://wa.me/5511965453806?text=Tenho%20interesse%20na%20peça%203D:%20Suporte%20para%20Fan%20Cooler" target="_blank" class="btn-buy"><i class="fab fa-whatsapp"></i> Pedir</a>
+          </div>
+        </div>
+        <div class="product-card" data-aos="zoom-in" data-aos-delay="200">
+          <div class="product-badge new">Novo</div>
+          <div class="product-icon"><i class="fas fa-microchip"></i></div>
+          <h3>Case para Raspberry Pi</h3>
+          <p>Case elegante e funcional para Raspberry Pi 4/5 com ventilação otimizada e acesso a todas as portas.</p>
+          <div class="product-footer">
+            <span class="product-price">Sob consulta</span>
+            <a href="https://wa.me/5511965453806?text=Tenho%20interesse%20na%20peça%203D:%20Case%20para%20Raspberry%20Pi" target="_blank" class="btn-buy"><i class="fab fa-whatsapp"></i> Pedir</a>
+          </div>
+        </div>
+        <div class="product-card" data-aos="zoom-in" data-aos-delay="300">
+          <div class="product-icon"><i class="fas fa-keyboard"></i></div>
+          <h3>Suporte para Teclado</h3>
+          <p>Suporte ergonômico para teclado mecânico. Melhora a postura e o conforto durante o uso prolongado.</p>
+          <div class="product-footer">
+            <span class="product-price">Sob consulta</span>
+            <a href="https://wa.me/5511965453806?text=Tenho%20interesse%20na%20peça%203D:%20Suporte%20para%20Teclado" target="_blank" class="btn-buy"><i class="fab fa-whatsapp"></i> Pedir</a>
+          </div>
+        </div>
+        <div class="product-card" data-aos="zoom-in" data-aos-delay="400">
+          <div class="product-icon"><i class="fas fa-plug"></i></div>
+          <h3>Organizador de Cabos</h3>
+          <p>Sistema modular de organização de cabos para mesa e rack. Diversas configurações disponíveis.</p>
+          <div class="product-footer">
+            <span class="product-price">Sob consulta</span>
+            <a href="https://wa.me/5511965453806?text=Tenho%20interesse%20na%20peça%203D:%20Organizador%20de%20Cabos" target="_blank" class="btn-buy"><i class="fab fa-whatsapp"></i> Pedir</a>
+          </div>
+        </div>
+        <div class="product-card" data-aos="zoom-in" data-aos-delay="500">
+          <div class="product-badge">Especial</div>
+          <div class="product-icon"><i class="fas fa-puzzle-piece"></i></div>
+          <h3>Peça sob Encomenda</h3>
+          <p>Desenvolvemos e imprimimos qualquer peça personalizada conforme sua necessidade. Envie seu projeto!</p>
+          <div class="product-footer">
+            <span class="product-price">Orçamento grátis</span>
+            <a href="https://wa.me/5511965453806?text=Gostaria%20de%20uma%20peça%203D%20personalizada" target="_blank" class="btn-buy"><i class="fab fa-whatsapp"></i> Pedir</a>
+          </div>
+        </div>
+        <div class="product-card" data-aos="zoom-in" data-aos-delay="600">
+          <div class="product-icon"><i class="fas fa-gamepad"></i></div>
+          <h3>Suporte para Controle</h3>
+          <p>Suporte de mesa para controles de videogame. Compatível com PS, Xbox e controles genéricos.</p>
+          <div class="product-footer">
+            <span class="product-price">Sob consulta</span>
+            <a href="https://wa.me/5511965453806?text=Tenho%20interesse%20na%20peça%203D:%20Suporte%20para%20Controle" target="_blank" class="btn-buy"><i class="fab fa-whatsapp"></i> Pedir</a>
+          </div>
+        </div>
+      </div>
+      <div class="text-center" data-aos="fade-up">
+        <a href="https://wa.me/5511965453806?text=Quero%20ver%20o%20catálogo%20completo%20de%20peças%203D" target="_blank" class="btn btn-primary" style="margin-top:2rem;">
+          <i class="fab fa-whatsapp"></i> Ver Catálogo Completo
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== VÍDEOS ===== -->
+  <section class="section" id="videos">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">Nosso Trabalho</span>
+        <h2 class="section-title">Portfólio em <span class="text-accent">Vídeo</span></h2>
+        <p class="section-desc">Acompanhe nossos trabalhos, impressões 3D e manutenções em ação. Siga nas redes sociais!</p>
+      </div>
+
+      <!-- Vídeos principais -->
+      <div class="videos-main-grid" data-aos="fade-up">
+        <div class="video-feature">
+          <div class="video-label"><i class="fab fa-youtube"></i> Destaque</div>
+          <div class="video-wrap">
+            <iframe src="https://www.youtube.com/embed/hN9RPsTWiLE?si=NJOozN32CS-uTKFz" title="Zaia Grupo - Vídeo Destaque 1" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+        </div>
+        <div class="video-feature">
+          <div class="video-label"><i class="fab fa-youtube"></i> Destaque</div>
+          <div class="video-wrap">
+            <iframe src="https://www.youtube.com/embed/UsX4bovB_4U?si=4KbTz23XbsQVsE5c" title="Zaia Grupo - Vídeo Destaque 2" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+        </div>
+      </div>
+
+      <!-- Shorts -->
+      <div class="shorts-header" data-aos="fade-up">
+        <h3><i class="fab fa-youtube"></i> <span class="text-accent">YouTube Shorts</span></h3>
+        <p>Vídeos rápidos com dicas e bastidores dos nossos serviços</p>
+      </div>
+      <div class="shorts-grid" data-aos="fade-up">
+        <div class="short-card">
+          <div class="video-label short-label"><i class="fas fa-film"></i> Short</div>
+          <div class="video-wrap short-wrap">
+            <iframe src="https://www.youtube.com/embed/dvEvVlf4iPg" title="Short 1" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+          </div>
+        </div>
+        <div class="short-card">
+          <div class="video-label short-label"><i class="fas fa-film"></i> Short</div>
+          <div class="video-wrap short-wrap">
+            <iframe src="https://www.youtube.com/embed/PmrrY8EOTgE" title="Short 2" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+          </div>
+        </div>
+        <div class="short-card">
+          <div class="video-label short-label"><i class="fas fa-film"></i> Short</div>
+          <div class="video-wrap short-wrap">
+            <iframe src="https://www.youtube.com/embed/fz1x17nnk7Y" title="Short 3" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+          </div>
+        </div>
+        <div class="short-card">
+          <div class="video-label short-label"><i class="fas fa-film"></i> Short</div>
+          <div class="video-wrap short-wrap">
+            <iframe src="https://www.youtube.com/embed/UanxdF5JMkU" title="Short 4" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== DIFERENCIAIS ===== -->
+  <section class="section section-dark" id="diferenciais">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">Por que nos escolher?</span>
+        <h2 class="section-title">Nossos <span class="text-accent">Diferenciais</span></h2>
+      </div>
+      <div class="diff-grid">
+        <div class="diff-item" data-aos="fade-right" data-aos-delay="100">
+          <i class="fas fa-clock"></i>
+          <div>
+            <h4>Atendimento Rápido</h4>
+            <p>Diagnóstico em até 24h e orçamento sem compromisso.</p>
+          </div>
+        </div>
+        <div class="diff-item" data-aos="fade-right" data-aos-delay="200">
+          <i class="fas fa-medal"></i>
+          <div>
+            <h4>Qualidade Garantida</h4>
+            <p>Peças originais e impressão 3D de alta precisão com garantia.</p>
+          </div>
+        </div>
+        <div class="diff-item" data-aos="fade-right" data-aos-delay="300">
+          <i class="fas fa-home"></i>
+          <div>
+            <h4>Atendimento em Domicílio</h4>
+            <p>Realizamos visitas técnicas em toda a região.</p>
+          </div>
+        </div>
+        <div class="diff-item" data-aos="fade-left" data-aos-delay="400">
+          <i class="fas fa-dollar-sign"></i>
+          <div>
+            <h4>Preço Justo</h4>
+            <p>Orçamentos transparentes e sem surpresas. Parcela no cartão.</p>
+          </div>
+        </div>
+        <div class="diff-item" data-aos="fade-left" data-aos-delay="500">
+          <i class="fas fa-headset"></i>
+          <div>
+            <h4>Suporte Pós-Serviço</h4>
+            <p>Acompanhamento e suporte remoto após cada atendimento.</p>
+          </div>
+        </div>
+        <div class="diff-item" data-aos="fade-left" data-aos-delay="600">
+          <i class="fas fa-recycle"></i>
+          <div>
+            <h4>Sustentabilidade</h4>
+            <p>Usamos filamentos eco-friendly e descarte responsável de resíduos eletrônicos.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTATO ===== -->
+  <section class="section" id="contato">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">Fale conosco</span>
+        <h2 class="section-title">Entre em <span class="text-accent">Contato</span></h2>
+        <p class="section-desc">Estamos prontos para atender você. Escolha o canal de sua preferência!</p>
+      </div>
+      <div class="contact-grid">
+        <!-- Card WhatsApp -->
+        <a href="https://wa.me/5511965453806?text=Olá!%20Vim%20pelo%20site%20e%20gostaria%20de%20mais%20informações." target="_blank" class="contact-card contact-whatsapp" data-aos="zoom-in" data-aos-delay="100">
+          <div class="contact-card-icon"><i class="fab fa-whatsapp"></i></div>
+          <h3>WhatsApp</h3>
+          <p>(11) 96545-3806</p>
+          <span class="contact-action">Enviar mensagem <i class="fas fa-arrow-right"></i></span>
+        </a>
+        <!-- Card Instagram -->
+        <a href="https://www.instagram.com/alvarenga250178/" target="_blank" class="contact-card contact-instagram" data-aos="zoom-in" data-aos-delay="200">
+          <div class="contact-card-icon"><i class="fab fa-instagram"></i></div>
+          <h3>Instagram</h3>
+          <p>@alvarenga250178</p>
+          <span class="contact-action">Seguir <i class="fas fa-arrow-right"></i></span>
+        </a>
+        <!-- Card Facebook -->
+        <a href="https://www.facebook.com/Fabio.alvarenga.one?locale=pt_BR" target="_blank" class="contact-card contact-facebook" data-aos="zoom-in" data-aos-delay="300">
+          <div class="contact-card-icon"><i class="fab fa-facebook-f"></i></div>
+          <h3>Facebook</h3>
+          <p>Fabio Alvarenga</p>
+          <span class="contact-action">Visitar perfil <i class="fas fa-arrow-right"></i></span>
+        </a>
+      </div>
+
+      <!-- Formulário de contato rápido -->
+      <div class="contact-form-wrap" data-aos="fade-up" data-aos-delay="200">
+        <h3 class="form-title">Envie uma mensagem</h3>
+        <form id="contactForm" class="contact-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="nome"><i class="fas fa-user"></i> Nome</label>
+              <input type="text" id="nome" placeholder="Seu nome completo" required />
+            </div>
+            <div class="form-group">
+              <label for="telefone"><i class="fas fa-phone"></i> Telefone</label>
+              <input type="tel" id="telefone" placeholder="(11) 99999-9999" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="assunto"><i class="fas fa-tag"></i> Assunto</label>
+            <select id="assunto">
+              <option value="">Selecione o assunto</option>
+              <option value="Manutenção de Notebook">Manutenção de Notebook</option>
+              <option value="Manutenção de Desktop">Manutenção de Desktop</option>
+              <option value="Impressão 3D">Impressão 3D</option>
+              <option value="Redes">Redes & Infraestrutura</option>
+              <option value="Remoção de Vírus">Remoção de Vírus</option>
+              <option value="Recuperação de Dados">Recuperação de Dados</option>
+              <option value="Outro">Outro</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="mensagem"><i class="fas fa-comment"></i> Mensagem</label>
+            <textarea id="mensagem" rows="4" placeholder="Descreva o que você precisa..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">
+            <i class="fab fa-whatsapp"></i> Enviar pelo WhatsApp
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <i class="fas fa-cube"></i>
+            <span>ZAIA <span class="text-accent">GRUPO</span></span>
+          </div>
+          <p>Especialistas em manutenção de informática e impressão 3D personalizada. Tecnologia e inovação ao seu alcance.</p>
+          <div class="footer-social">
+            <a href="https://wa.me/5511965453806" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+            <a href="https://www.instagram.com/alvarenga250178/" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.facebook.com/Fabio.alvarenga.one?locale=pt_BR" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://www.youtube.com/embed/hN9RPsTWiLE" target="_blank" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Serviços</h4>
+          <ul>
+            <li><a href="#servicos">Manutenção de Notebooks</a></li>
+            <li><a href="#servicos">Manutenção de Desktops</a></li>
+            <li><a href="#pecas3d">Impressão 3D</a></li>
+            <li><a href="#servicos">Redes & Infraestrutura</a></li>
+            <li><a href="#servicos">Remoção de Vírus</a></li>
+            <li><a href="#servicos">Recuperação de Dados</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Navegação</h4>
+          <ul>
+            <li><a href="#home">Início</a></li>
+            <li><a href="#servicos">Serviços</a></li>
+            <li><a href="#pecas3d">Peças 3D</a></li>
+            <li><a href="#videos">Portfólio</a></li>
+            <li><a href="#contato">Contato</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Contato</h4>
+          <a href="https://wa.me/5511965453806" target="_blank" class="footer-contact-item">
+            <i class="fab fa-whatsapp"></i> (11) 96545-3806
+          </a>
+          <a href="https://www.instagram.com/alvarenga250178/" target="_blank" class="footer-contact-item">
+            <i class="fab fa-instagram"></i> @alvarenga250178
+          </a>
+          <a href="https://www.facebook.com/Fabio.alvarenga.one?locale=pt_BR" target="_blank" class="footer-contact-item">
+            <i class="fab fa-facebook-f"></i> Fabio Alvarenga
+          </a>
+          <div class="footer-whatsapp-btn">
+            <a href="https://wa.me/5511965453806?text=Olá!%20Vim%20pelo%20site%20Zaia%20Grupo." target="_blank" class="btn btn-primary">
+              <i class="fab fa-whatsapp"></i> Falar Agora
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 <strong>Zaia Grupo</strong>. Todos os direitos reservados.</p>
+        <p>Desenvolvido com <i class="fas fa-heart" style="color:#e11d48;"></i> para inovar</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Float Button -->
+  <a href="https://wa.me/5511965453806?text=Olá!%20Vim%20pelo%20site%20Zaia%20Grupo%20e%20gostaria%20de%20mais%20informações." target="_blank" class="whatsapp-float" aria-label="WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+    <span class="whatsapp-tooltip">Fale conosco!</span>
+  </a>
+
+  <!-- AOS -->
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <!-- Main JS -->
+  <script src="js/main.js"></script>
+</body>
+</html>
